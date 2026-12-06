@@ -22,10 +22,9 @@ python3 -m venv .venv
 ## Steps
 
 1. If the virtual environment doesn't exist, create it and install ruff
-2. Run `.venv/bin/ruff check` on the Python file to identify linting issues
-3. Run `.venv/bin/ruff format` to automatically fix formatting issues
-4. Run `.venv/bin/ruff check --fix` to automatically fix linting issues
-5. Report any issues that couldn't be automatically fixed
+2. Run `.venv/bin/ruff format` to automatically fix formatting issues
+3. Run `.venv/bin/ruff check --fix` to automatically fix linting issues
+4. Report any issues that couldn't be automatically fixed
 
 ## Guidelines
 
@@ -37,7 +36,6 @@ python3 -m venv .venv
 ## Example commands
 
 ```bash
-.venv/bin/ruff check day-1/solution-1.py
 .venv/bin/ruff format day-1/solution-1.py
 .venv/bin/ruff check --fix day-1/solution-1.py
 ```
