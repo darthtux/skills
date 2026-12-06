@@ -22,7 +22,8 @@ Empty file - user will paste the part 1 problem description here
 Empty file - user will paste the part 2 problem description here
 
 ### solution-1.py
-Python script to solve part 1 with the following template:
+
+Executable python script to solve part 1 with the following template:
 
 ```python
 #!/usr/bin/env python3
@@ -42,7 +43,8 @@ if __name__ == "__main__":
 ```
 
 ### solution-2.py
-Python script to solve part 2 with the following template:
+
+Executable python script to solve part 2 with the following template:
 
 ```python
 #!/usr/bin/env python3
