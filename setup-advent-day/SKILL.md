@@ -42,9 +42,15 @@ Python script to solve part 1 with the following template:
 import argparse
 from collections import Counter
 
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("-t", "--test", action="store_true", help="Use example-input.txt instead of input.txt")
+    parser.add_argument(
+        "-t",
+        "--test",
+        action="store_true",
+        help="Use example-input.txt instead of input.txt",
+    )
     args = parser.parse_args()
 
     input_file = "example-input.txt" if args.test else "input.txt"
@@ -54,6 +60,7 @@ def main():
         data = [line.strip() for line in f if line.strip()]
 
     # Your solution here
+
 
 if __name__ == "__main__":
     main()
@@ -71,9 +78,15 @@ Executable python script to solve part 2 with the following template:
 import argparse
 from collections import Counter
 
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("-t", "--test", action="store_true", help="Use example-input.txt instead of input.txt")
+    parser.add_argument(
+        "-t",
+        "--test",
+        action="store_true",
+        help="Use example-input.txt instead of input.txt",
+    )
     args = parser.parse_args()
 
     input_file = "example-input.txt" if args.test else "input.txt"
@@ -83,6 +96,7 @@ def main():
         data = [line.strip() for line in f if line.strip()]
 
     # Your solution here
+
 
 if __name__ == "__main__":
     main()
